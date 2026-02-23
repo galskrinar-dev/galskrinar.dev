@@ -1,5 +1,5 @@
 # galskrinar.dev
-# Živijo, jaz sem [Tvoje Ime/Vzdevek]! 👋
+# Živijo, jaz sem Gal! 👋
 
 - 🎓 Sem osnovnošolec, ki ga zanima prihodnost umetne inteligence.
 - 🚀 Trenutno raziskujem AI trende (Stanford HAI Index 2025).
